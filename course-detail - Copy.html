@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details - CourseHub</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">CourseHub</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div id="auth-buttons">
+                    <a href="login.html" class="btn btn-outline">Login</a>
+                    <a href="signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+                <div id="user-menu" class="user-menu hidden">
+                    <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
+                    <button class="btn btn-logout" onclick="logout()">Logout</button>
+                </div>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Course Detail Section -->
+    <section class="course-detail">
+        <div class="container">
+            <div class="course-detail-layout">
+                <!-- Main Content -->
+                <div class="course-detail-main">
+                    <div class="breadcrumb">
+                        <a href="index.html">Home</a>
+                        <span>/</span>
+                        <a href="courses.html">Courses</a>
+                        <span>/</span>
+                        <span id="course-breadcrumb">Course Name</span>
+                    </div>
+
+                    <h1 id="course-title">Course Title</h1>
+
+                    <div class="course-meta">
+                        <span class="rating">
+                            <i class="fas fa-star"></i>
+                            <span id="course-rating">4.8</span>
+                            <span class="review-count">(1,234 reviews)</span>
+                        </span>
+                        <span class="students">
+                            <i class="fas fa-users"></i>
+                            <span id="course-students">5,678 students</span>
+                        </span>
+                        <span class="duration">
+                            <i class="fas fa-clock"></i>
+                            <span id="course-duration">40 hours</span>
+                        </span>
+                        <span class="level">
+                            <i class="fas fa-signal"></i>
+                            <span id="course-level">Intermediate</span>
+                        </span>
+                    </div>
+
+                    <div class="course-image" id="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                    </div>
+
+                    <div class="course-description">
+                        <h2>Course Description</h2>
+                        <p id="course-description">Course description will be loaded here.</p>
+                    </div>
+
+                    <div class="course-instructor">
+                        <h2>Instructor</h2>
+                        <div class="instructor-card">
+                            <div class="instructor-avatar" id="instructor-avatar">JD</div>
+                            <div class="instructor-info">
+                                <h3 id="instructor-name">John Doe</h3>
+                                <p id="instructor-title">Senior Developer at Tech Company</p>
+                                <div class="instructor-stats">
+                                    <span><i class="fas fa-star"></i> 4.9 Rating</span>
+                                    <span><i class="fas fa-users"></i> 12,345 Students</span>
+                                    <span><i class="fas fa-play-circle"></i> 8 Courses</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-curriculum">
+                        <h2>Course Curriculum</h2>
+                        <div class="curriculum-list" id="course-curriculum">
+                            <!-- Curriculum will be loaded dynamically -->
+                        </div>
+                    </div>
+
+                    <div class="course-reviews">
+                        <h2>Student Reviews</h2>
+                        <div class="reviews-summary">
+                            <div class="reviews-average">
+                                <h3 id="reviews-average">4.8</h3>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <p id="reviews-count">1,234 reviews</p>
+                            </div>
+                            <div class="reviews-breakdown">
+                                <div class="review-bar">
+                                    <span>5 stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 70%"></div>
+                                    </div>
+                                    <span>70%</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span>4 stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 20%"></div>
+                                    </div>
+                                    <span>20%</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span>3 stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 7%"></div>
+                                    </div>
+                                    <span>7%</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span>2 stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 2%"></div>
+                                    </div>
+                                    <span>2%</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span>1 star</span>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 1%"></div>
+                                    </div>
+                                    <span>1%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="reviews-list" id="reviews-list">
+                            <!-- Reviews will be loaded dynamically -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="course-detail-sidebar">
+                    <div class="course-card">
+                        <div class="course-price">
+                            <span class="current-price" id="course-price">$99.99</span>
+                            <span class="original-price" id="course-original-price">$199.99</span>
+                            <span class="discount">50% OFF</span>
+                        </div>
+
+                        <button class="btn btn-primary btn-large btn-full" id="add-to-cart-btn" onclick="addToCart()">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+
+                        <button class="btn btn-outline btn-full" id="buy-now-btn" onclick="buyNow()">
+                            Buy Now
+                        </button>
+
+                        <div class="course-features">
+                            <div class="feature">
+                                <i class="fas fa-infinity"></i>
+                                <span>Lifetime access</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Access on mobile</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-certificate"></i>
+                                <span>Certificate of completion</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-tv"></i>
+                                <span>TV access</span>
+                            </div>
+                        </div>
+
+                        <div class="money-back">
+                            <i class="fas fa-undo"></i>
+                            <span>30-day money-back guarantee</span>
+                        </div>
+                    </div>
+
+                    <div class="share-course">
+                        <h3>Share this course</h3>
+                        <div class="share-buttons">
+                            <a href="#" class="share-btn facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="share-btn twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="share-btn linkedin"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="share-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>CourseHub</h3>
+                    <p>Empowering learners worldwide with quality online education.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> support@coursehub.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Education St, Learning City</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CourseHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/course-detail.js"></script>
+</body>
+</html>

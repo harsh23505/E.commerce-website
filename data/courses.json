@@ -1,0 +1,229 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Complete Web Development Bootcamp",
+      "instructor": "Dr. Angela Yu",
+      "category": "web-development",
+      "price": 99.99,
+      "originalPrice": 199.99,
+      "rating": 4.8,
+      "students": 12500,
+      "duration": "52 hours",
+      "level": "beginner",
+      "description": "Learn web development from scratch. This comprehensive course covers HTML, CSS, JavaScript, React, Node.js, and more. Perfect for beginners who want to become full-stack developers.",
+      "image": "web-dev",
+      "curriculum": [
+        { "title": "Introduction to Web Development", "lessons": 5 },
+        { "title": "HTML Fundamentals", "lessons": 8 },
+        { "title": "CSS Styling & Layout", "lessons": 12 },
+        { "title": "JavaScript Basics", "lessons": 15 },
+        { "title": "React Framework", "lessons": 20 },
+        { "title": "Node.js & Express", "lessons": 18 },
+        { "title": "Database Integration", "lessons": 10 },
+        { "title": "Deployment & DevOps", "lessons": 8 }
+      ],
+      "reviews": [
+        { "name": "John Smith", "rating": 5, "comment": "Amazing course! Everything was explained clearly." },
+        { "name": "Sarah Johnson", "rating": 5, "comment": "Best web development course I've ever taken." },
+        { "name": "Mike Wilson", "rating": 4, "comment": "Great content, very comprehensive." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Data Science and Machine Learning",
+      "instructor": "Andrew Ng",
+      "category": "data-science",
+      "price": 129.99,
+      "originalPrice": 249.99,
+      "rating": 4.9,
+      "students": 8900,
+      "duration": "48 hours",
+      "level": "intermediate",
+      "description": "Master data science concepts and machine learning algorithms. Learn Python, pandas, scikit-learn, TensorFlow, and more. Build real-world projects.",
+      "image": "data-science",
+      "curriculum": [
+        { "title": "Python for Data Science", "lessons": 10 },
+        { "title": "Data Analysis with Pandas", "lessons": 12 },
+        { "title": "Data Visualization", "lessons": 8 },
+        { "title": "Machine Learning Fundamentals", "lessons": 15 },
+        { "title": "Deep Learning with TensorFlow", "lessons": 18 },
+        { "title": "Natural Language Processing", "lessons": 12 },
+        { "title": "Computer Vision", "lessons": 10 },
+        { "title": "Capstone Project", "lessons": 8 }
+      ],
+      "reviews": [
+        { "name": "Emily Chen", "rating": 5, "comment": "Excellent course for data science." },
+        { "name": "David Brown", "rating": 5, "comment": "Andrew Ng is an amazing instructor." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "iOS App Development with Swift",
+      "instructor": "Angela Yu",
+      "category": "mobile-development",
+      "price": 89.99,
+      "originalPrice": 179.99,
+      "rating": 4.7,
+      "students": 6700,
+      "duration": "44 hours",
+      "level": "beginner",
+      "description": "Build iOS apps from scratch using Swift and SwiftUI. Learn app architecture, UI design, and publish your apps to the App Store.",
+      "image": "ios-dev",
+      "curriculum": [
+        { "title": "Swift Fundamentals", "lessons": 12 },
+        { "title": "SwiftUI Basics", "lessons": 10 },
+        { "title": "App Architecture", "lessons": 8 },
+        { "title": "UI/UX Design", "lessons": 12 },
+        { "title": "Networking & APIs", "lessons": 10 },
+        { "title": "Core Data", "lessons": 8 },
+        { "title": "App Store Deployment", "lessons": 6 },
+        { "title": "Advanced iOS Features", "lessons": 12 }
+      ],
+      "reviews": [
+        { "name": "Tom Davis", "rating": 5, "comment": "Great iOS development course!" },
+        { "name": "Lisa Wang", "rating": 4, "comment": "Very comprehensive and well-structured." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "UI/UX Design Masterclass",
+      "instructor": "Gary Simon",
+      "category": "design",
+      "price": 79.99,
+      "originalPrice": 159.99,
+      "rating": 4.6,
+      "students": 5400,
+      "duration": "36 hours",
+      "level": "beginner",
+      "description": "Learn UI/UX design principles and tools. Master Figma, design thinking, user research, and create stunning interfaces.",
+      "image": "ui-ux",
+      "curriculum": [
+        { "title": "Design Fundamentals", "lessons": 8 },
+        { "title": "User Research", "lessons": 6 },
+        { "title": "Wireframing", "lessons": 8 },
+        { "title": "Figma Mastery", "lessons": 12 },
+        { "title": "Prototyping", "lessons": 10 },
+        { "title": "Design Systems", "lessons": 8 },
+        { "title": "Portfolio Building", "lessons": 6 },
+        { "title": "Career in Design", "lessons": 4 }
+      ],
+      "reviews": [
+        { "name": "Amy Lee", "rating": 5, "comment": "Perfect for beginners in design." },
+        { "name": "Chris Martin", "rating": 4, "comment": "Great practical projects." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Digital Marketing Complete Guide",
+      "instructor": "Neil Patel",
+      "category": "marketing",
+      "price": 69.99,
+      "originalPrice": 139.99,
+      "rating": 4.5,
+      "students": 9200,
+      "duration": "32 hours",
+      "level": "beginner",
+      "description": "Master digital marketing strategies including SEO, social media marketing, content marketing, email marketing, and analytics.",
+      "image": "marketing",
+      "curriculum": [
+        { "title": "Marketing Fundamentals", "lessons": 6 },
+        { "title": "SEO Mastery", "lessons": 10 },
+        { "title": "Social Media Marketing", "lessons": 12 },
+        { "title": "Content Marketing", "lessons": 8 },
+        { "title": "Email Marketing", "lessons": 8 },
+        { "title": "Paid Advertising", "lessons": 10 },
+        { "title": "Analytics & Reporting", "lessons": 6 },
+        { "title": "Marketing Strategy", "lessons": 8 }
+      ],
+      "reviews": [
+        { "name": "Rachel Green", "rating": 5, "comment": "Comprehensive marketing course." },
+        { "name": "Mark Taylor", "rating": 4, "comment": "Very practical and actionable." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Business Strategy & Management",
+      "instructor": "Michael Porter",
+      "category": "business",
+      "price": 149.99,
+      "originalPrice": 299.99,
+      "rating": 4.8,
+      "students": 4500,
+      "duration": "40 hours",
+      "level": "intermediate",
+      "description": "Learn business strategy, management principles, leadership skills, and how to build successful companies in the modern economy.",
+      "image": "business",
+      "curriculum": [
+        { "title": "Strategic Thinking", "lessons": 8 },
+        { "title": "Market Analysis", "lessons": 10 },
+        { "title": "Competitive Strategy", "lessons": 12 },
+        { "title": "Leadership Skills", "lessons": 10 },
+        { "title": "Financial Management", "lessons": 12 },
+        { "title": "Operations Management", "lessons": 8 },
+        { "title": "Innovation & Growth", "lessons": 10 },
+        { "title": "Case Studies", "lessons": 12 }
+      ],
+      "reviews": [
+        { "name": "James Wilson", "rating": 5, "comment": "Excellent business strategy course." },
+        { "name": "Jennifer Brown", "rating": 5, "comment": "Very insightful and practical." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Android Development with Kotlin",
+      "instructor": "Philipp Lackner",
+      "category": "mobile-development",
+      "price": 94.99,
+      "originalPrice": 189.99,
+      "rating": 4.7,
+      "students": 5800,
+      "duration": "46 hours",
+      "level": "intermediate",
+      "description": "Build Android apps using Kotlin and Jetpack Compose. Learn modern Android development, architecture patterns, and publish to Play Store.",
+      "image": "android-dev",
+      "curriculum": [
+        { "title": "Kotlin Fundamentals", "lessons": 10 },
+        { "title": "Android Basics", "lessons": 12 },
+        { "title": "Jetpack Compose", "lessons": 14 },
+        { "title": "Architecture Patterns", "lessons": 10 },
+        { "title": "Networking & APIs", "lessons": 10 },
+        { "title": "Room Database", "lessons": 8 },
+        { "title": "Testing", "lessons": 8 },
+        { "title": "Play Store Deployment", "lessons": 6 }
+      ],
+      "reviews": [
+        { "name": "Alex Turner", "rating": 5, "comment": "Best Android course available." },
+        { "name": "Maria Garcia", "rating": 4, "comment": "Great content and explanations." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Advanced React & Redux",
+      "instructor": "Stephen Grider",
+      "category": "web-development",
+      "price": 109.99,
+      "originalPrice": 219.99,
+      "rating": 4.9,
+      "students": 7200,
+      "duration": "38 hours",
+      "level": "advanced",
+      "description": "Master advanced React concepts, Redux state management, performance optimization, and build complex applications.",
+      "image": "react-advanced",
+      "curriculum": [
+        { "title": "Advanced React Patterns", "lessons": 10 },
+        { "title": "Redux Fundamentals", "lessons": 12 },
+        { "title": "React Router", "lessons": 8 },
+        { "title": "Hooks Deep Dive", "lessons": 10 },
+        { "title": "Performance Optimization", "lessons": 8 },
+        { "title": "Testing React Apps", "lessons": 10 },
+        { "title": "TypeScript with React", "lessons": 10 },
+        { "title": "Real-world Projects", "lessons": 12 }
+      ],
+      "reviews": [
+        { "name": "Kevin Lee", "rating": 5, "comment": "Advanced concepts explained perfectly." },
+        { "name": "Sophie Martin", "rating": 5, "comment": "Transformed my React skills." }
+      ]
+    }
+  ]
+}

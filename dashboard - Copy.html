@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CourseHub</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">CourseHub</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-auth">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div id="auth-buttons">
+                    <a href="login.html" class="btn btn-outline">Login</a>
+                    <a href="signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+                <div id="user-menu" class="user-menu hidden">
+                    <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
+                    <button class="btn btn-logout" onclick="logout()">Logout</button>
+                </div>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Section -->
+    <section class="dashboard-section">
+        <div class="container">
+            <div class="dashboard-layout">
+                <!-- Sidebar -->
+                <aside class="dashboard-sidebar">
+                    <div class="user-profile">
+                        <div class="user-avatar" id="dashboard-avatar">JD</div>
+                        <h3 id="dashboard-username">John Doe</h3>
+                        <p id="dashboard-email">john@example.com</p>
+                    </div>
+
+                    <nav class="dashboard-nav">
+                        <a href="#" class="active" data-tab="my-courses">
+                            <i class="fas fa-book"></i> My Courses
+                        </a>
+                        <a href="#" data-tab="progress">
+                            <i class="fas fa-chart-line"></i> Progress
+                        </a>
+                        <a href="#" data-tab="certificates">
+                            <i class="fas fa-certificate"></i> Certificates
+                        </a>
+                        <a href="#" data-tab="settings">
+                            <i class="fas fa-cog"></i> Settings
+                        </a>
+                    </nav>
+                </aside>
+
+                <!-- Main Content -->
+                <main class="dashboard-main">
+                    <!-- My Courses Tab -->
+                    <div class="dashboard-tab active" id="my-courses">
+                        <h2>My Courses</h2>
+                        <div class="courses-grid" id="my-courses-grid">
+                            <!-- Courses will be loaded dynamically -->
+                        </div>
+                        <div id="no-courses" class="no-courses hidden">
+                            <div class="no-courses-icon">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                            <h3>You haven't purchased any courses yet</h3>
+                            <p>Start learning by browsing our course catalog</p>
+                            <a href="courses.html" class="btn btn-primary">Browse Courses</a>
+                        </div>
+                    </div>
+
+                    <!-- Progress Tab -->
+                    <div class="dashboard-tab" id="progress">
+                        <h2>Learning Progress</h2>
+                        <div class="progress-stats">
+                            <div class="stat-card">
+                                <i class="fas fa-book"></i>
+                                <h3 id="total-courses">0</h3>
+                                <p>Total Courses</p>
+                            </div>
+                            <div class="stat-card">
+                                <i class="fas fa-play-circle"></i>
+                                <h3 id="in-progress">0</h3>
+                                <p>In Progress</p>
+                            </div>
+                            <div class="stat-card">
+                                <i class="fas fa-check-circle"></i>
+                                <h3 id="completed">0</h3>
+                                <p>Completed</p>
+                            </div>
+                            <div class="stat-card">
+                                <i class="fas fa-clock"></i>
+                                <h3 id="hours-learned">0</h3>
+                                <p>Hours Learned</p>
+                            </div>
+                        </div>
+                        <div class="progress-list" id="progress-list">
+                            <!-- Progress items will be loaded dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- Certificates Tab -->
+                    <div class="dashboard-tab" id="certificates">
+                        <h2>My Certificates</h2>
+                        <div class="certificates-grid" id="certificates-grid">
+                            <!-- Certificates will be loaded dynamically -->
+                        </div>
+                        <div id="no-certificates" class="no-courses hidden">
+                            <div class="no-courses-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <h3>No certificates yet</h3>
+                            <p>Complete courses to earn your certificates</p>
+                        </div>
+                    </div>
+
+                    <!-- Settings Tab -->
+                    <div class="dashboard-tab" id="settings">
+                        <h2>Account Settings</h2>
+                        <form id="settings-form" onsubmit="handleSettingsUpdate(event)">
+                            <div class="form-section">
+                                <h3>Profile Information</h3>
+                                <div class="form-group">
+                                    <label for="settings-name">Full Name</label>
+                                    <input type="text" id="settings-name" name="name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="settings-email">Email Address</label>
+                                    <input type="email" id="settings-email" name="email">
+                                </div>
+                                <div class="form-group">
+                                    <label for="settings-phone">Phone Number</label>
+                                    <input type="tel" id="settings-phone" name="phone">
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h3>Change Password</h3>
+                                <div class="form-group">
+                                    <label for="current-password">Current Password</label>
+                                    <input type="password" id="current-password" name="current-password">
+                                </div>
+                                <div class="form-group">
+                                    <label for="new-password">New Password</label>
+                                    <input type="password" id="new-password" name="new-password">
+                                </div>
+                                <div class="form-group">
+                                    <label for="confirm-new-password">Confirm New Password</label>
+                                    <input type="password" id="confirm-new-password" name="confirm-new-password">
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h3>Preferences</h3>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="email-notifications" checked>
+                                    <span>Email notifications for course updates</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="promo-notifications">
+                                    <span>Promotional emails and offers</span>
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Save Changes</button>
+                        </form>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>CourseHub</h3>
+                    <p>Empowering learners worldwide with quality online education.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> support@coursehub.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Education St, Learning City</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CourseHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
